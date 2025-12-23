@@ -1,0 +1,66 @@
+.link-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: $font-bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid $color-accent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.link-cta:hover,
+.link-cta:focus-visible {
+  color: $color-accent;
+  border-bottom-color: $color-accent;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: $color-white;
+  transition: color 0.2s ease;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: $color-accent;
+}
+
+.project-link {
+  font-weight: $font-bold;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+  color: $color-accent;
+  border-bottom-color: $color-accent;
+}
+
+.button-submit {
+  justify-self: start;
+  padding: 0 0 6px;
+  border-bottom: 2px solid $color-accent;
+  font-weight: $font-bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.button-submit:hover,
+.button-submit:focus-visible {
+  color: $color-accent;
+  border-bottom-color: $color-accent;
+}
